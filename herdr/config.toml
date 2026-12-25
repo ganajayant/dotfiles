@@ -1,0 +1,52 @@
+onboarding = false
+
+[keys]
+prefix = "ctrl+a"
+
+split_vertical = "prefix+|"
+split_horizontal = "prefix+minus"
+zoom = "prefix+m"
+reload_config = "prefix+r"
+resize_mode = "prefix+shift+r"
+focus_pane_left = "prefix+h"
+focus_pane_down = "prefix+j"
+focus_pane_up = "prefix+k"
+focus_pane_right = "prefix+l"
+resize_pane_left = "prefix+ctrl+h"
+resize_pane_down = "prefix+ctrl+j"
+resize_pane_up = "prefix+ctrl+k"
+resize_pane_right = "prefix+ctrl+l"
+
+detach = "prefix+d"
+rename_tab = "prefix+comma"
+close_tab = "prefix+ampersand"
+
+[theme]
+name = "catppuccin"
+auto_switch = true
+light_name = "catppuccin-latte"
+dark_name = "catppuccin"
+
+[ui.toast]
+delivery = "system"
+
+[[keys.command]]
+key = "prefix+f"
+type = "plugin_action"
+command = "sessionizer.open"
+description = "open project workspace"
+
+[[keys.command]]
+key = "prefix+up"
+type = "plugin_action"
+command = "sessionizer.worktree-open"
+description = "open worktree workspace"
+
+[[keys.command]]
+key = "prefix+down"
+type = "plugin_action"
+command = "sessionizer.close"
+description = "close or remove workspaces"
+
+[ui]
+status_indicators = "symbols"

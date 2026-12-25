@@ -139,9 +139,10 @@ setup_symlinks() {
     create_symlink "$DOTFILES_DIR/ghostty" "$CONFIG_DIR/ghostty"
     create_symlink "$DOTFILES_DIR/aerospace/.aerospace.toml" "$REAL_HOME/.aerospace.toml"
     create_symlink "$DOTFILES_DIR/tmux/.tmux.conf" "$REAL_HOME/.tmux.conf"
+    create_symlink "$DOTFILES_DIR/herdr/config.toml" "$CONFIG_DIR/herdr/config.toml"
+    create_symlink "$DOTFILES_DIR/herdr/plugins/config/sessionizer/config.toml" "$CONFIG_DIR/herdr/plugins/config/sessionizer/config.toml"
     create_symlink "$DOTFILES_DIR/.gitconfig" "$REAL_HOME/.gitconfig"
 }
-
 update_path() {
     if [[ ":$PATH:" != *":$REAL_HOME/bin:/usr/local/bin:"* ]]; then
         export PATH="$REAL_HOME/bin:/usr/local/bin:$PATH"

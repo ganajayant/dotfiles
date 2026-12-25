@@ -1,9 +1,9 @@
+# The following lines were added by Docker Desktop to add commands to your PATH.
+export PATH="$PATH:/Users/ganajayantsigadam/.docker/bin"
+# End of Docker Desktop section.
+
 # Keep PATH free of duplicate entries
 typeset -U path PATH
-
-# The following lines were added by Docker Desktop to add commands to your PATH.
-export PATH="$PATH:$HOME/.docker/bin"
-# End of Docker Desktop section.
 
 # Homebrew
 if [[ -x /opt/homebrew/bin/brew ]]; then

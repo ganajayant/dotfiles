@@ -1,5 +1,5 @@
 config-version = 2
-
+experimental-native-tabs = true
 start-at-login = true
 
 enable-normalization-flatten-containers = true
@@ -32,10 +32,6 @@ if.app-id = 'com.electron.dockerdesktop'
 run = 'move-node-to-workspace 4'
 
 [[on-window-detected]]
-if.app-id = 'com.postmanlabs.mac'
-run = 'move-node-to-workspace 4'
-
-[[on-window-detected]]
 if.app-id = 'org.dbgate'
 run = 'move-node-to-workspace 4'
 
@@ -58,7 +54,6 @@ run = 'move-node-to-workspace e'
 [[on-window-detected]]
 if.app-id = 'com.apple.finder'
 run = [
-    'layout floating',
     'move-node-to-workspace r',
 ]
 
